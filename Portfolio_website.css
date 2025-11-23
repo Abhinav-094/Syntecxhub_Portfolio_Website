@@ -1,0 +1,213 @@
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    :root {
+      --primary: #6a5acd;
+      --primary-dark: #5846bf;
+      --bg: #f6f4ff;
+      --text: #2a2a2a;
+      --card-bg: #ffffff;
+      --hover-bg: #e8e4ff;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    /* HEADER */
+    header {
+      width: 100%;
+      padding: 20px 40px;
+      background: var(--card-bg);
+      box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      border-bottom: 2px solid var(--primary);
+    }
+
+    header h1 a {
+      text-decoration: none;
+      color: var(--primary);
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    /* NAV */
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 500;
+      transition: 0.3s ease;
+    }
+
+    nav a:hover {
+      color: var(--primary);
+      transform: translateY(-3px);
+    }
+
+    /* SECTIONS */
+    section {
+      padding: 70px 12%;
+    }
+
+    section h2 {
+      font-size: 36px;
+      margin-bottom: 12px;
+      color: var(--primary);
+      position: relative;
+    }
+
+    section h2::after {
+      content: "";
+      width: 60px;
+      height: 4px;
+      background: var(--primary);
+      position: absolute;
+      left: 0;
+      bottom: -8px;
+      border-radius: 4px;
+      transform: scaleX(0);
+      transition: 0.4s;
+    }
+
+    section:hover h2::after {
+      transform: scaleX(1);
+    }
+
+    /* ABOUT */
+    #about p {
+      max-width: 650px;
+      font-size: 18px;
+      line-height: 1.7;
+      opacity: 0.9;
+    }
+
+    /* SKILLS */
+    .skills-box {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      margin-top: 25px;
+      gap: 20px;
+    }
+
+    .skill {
+      background: var(--card-bg);
+      padding: 16px;
+      border-radius: 10px;
+      text-align: center;
+      font-weight: 500;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+      transition: 0.3s;
+    }
+
+    .skill:hover {
+      background: var(--primary);
+      color: white;
+      transform: translateY(-6px);
+    }
+
+    /* PROJECTS */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+      margin-top: 25px;
+    }
+
+    .project-card {
+      background: var(--card-bg);
+      padding: 22px;
+      border-radius: 12px;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+      transition: 0.3s;
+      border-bottom: 4px solid transparent;
+    }
+
+    .project-card:hover {
+      background: var(--hover-bg);
+      border-bottom: 4px solid var(--primary);
+      transform: translateY(-6px);
+    }
+
+    .project-card h3 {
+      color: var(--primary);
+      margin-bottom: 8px;
+    }
+
+    /* CONTACT */
+    form {
+      max-width: 450px;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    input, textarea {
+      padding: 12px;
+      border: 1px solid #bdbdbd;
+      border-radius: 10px;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    input:focus, textarea:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 8px rgba(106,90,205,0.4);
+      outline: none;
+    }
+
+    button {
+      width: 170px;
+      padding: 12px;
+      background: var(--primary);
+      border: none;
+      color: white;
+      font-size: 16px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.3s;
+      font-weight: 600;
+    }
+
+    button:hover {
+      background: var(--primary-dark);
+      transform: translateY(-4px);
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: var(--card-bg);
+      border-top: 2px solid var(--primary);
+      margin-top: 40px;
+      color: #444;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      nav {
+        margin-top: 10px;
+      }
+    }
+
+
+
+
+    
